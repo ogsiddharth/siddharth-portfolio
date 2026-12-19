@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">SM profile illustration</title>
+  <desc id="desc">A simple circular blue profile illustration with the letters SM.</desc>
+  <rect width="160" height="160" rx="80" fill="#e7eefb"/>
+  <circle cx="80" cy="58" r="28" fill="#8aa5d5"/>
+  <path d="M30 145c5-29 24-44 50-44s45 15 50 44" fill="#8aa5d5"/>
+  <text x="80" y="87" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#17345f">SM</text>
+</svg>
