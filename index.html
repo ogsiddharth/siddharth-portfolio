@@ -1,36 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Personal portfolio of Siddharth Maurya, an MCA student learning web development.">
     <title>Siddharth Maurya | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <header>
-        <h1>Siddharth Maurya</h1>
-        <p>MCA Student | Aspiring Software Developer</p>
-
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="header-content">
+            <p class="eyebrow">PERSONAL PORTFOLIO</p>
+            <h1>Siddharth Maurya</h1>
+            <p class="tagline">MCA Student <span aria-hidden="true">•</span> Aspiring Software Developer</p>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
         <section id="about">
             <h2>About Me</h2>
-            <img src="assets/profile.svg" alt="Simple profile illustration with the initials SM" width="160" height="160">
-            <p>Hello! I am Siddharth, an MCA student interested in web development and software engineering. I enjoy learning how websites work and building useful projects. I am currently improving my skills in HTML, CSS and JavaScript, and I plan to explore React and backend development next.</p>
-            <p>My goal is to become a software developer who can build practical, user-friendly web applications.</p>
-            <p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content" target="_blank" rel="noopener noreferrer">Learn HTML with the MDN guide</a></p>
+            <img src="assets/profile.svg" alt="Simple profile illustration with the initials SM" width="160"
+                height="160">
+            <div class="about-copy">
+                <p>Hello! I am Siddharth, an MCA student interested in web development and software engineering. I enjoy
+                    learning how websites work and building useful projects. I am currently improving my skills in HTML,
+                    CSS and JavaScript, and I plan to explore React and backend development next.</p>
+                <p>My goal is to become a software developer who can build practical, user-friendly web applications.
+                </p>
+                <p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content"
+                        target="_blank" rel="noopener noreferrer">Learn HTML with the MDN guide</a></p>
+            </div>
         </section>
-
-        <hr>
 
         <section id="skills">
             <h2>Skills</h2>
@@ -43,57 +56,76 @@
             </ul>
         </section>
 
-        <hr>
-
         <section id="projects">
-            <h2>Projects</h2>
-
+            <h2>Selected Projects</h2>
             <article>
+                <p class="project-number">01 / WEB PROJECT</p>
                 <h3>Wallixa - Wallpaper Website</h3>
-                <p>A wallpaper collection website project focused on browsing and discovering wallpapers across different categories.</p>
-                <p><a href="https://wallixa.netlify.app/" target="_blank" rel="noopener noreferrer">Visit Wallixa</a></p>
+                <p>A wallpaper collection website project focused on browsing and discovering wallpapers across
+                    different categories.</p>
+                <a href="https://wallixa.netlify.app/" target="_blank" rel="noopener noreferrer">Visit Wallixa <span
+                        aria-hidden="true">↗</span></a>
             </article>
-
             <article>
+                <p class="project-number">02 / LEARNING PROJECT</p>
                 <h3>Personal Portfolio</h3>
-                <p>This portfolio is a learning project created to practise semantic HTML. CSS styling and JavaScript features will be added in the next stages.</p>
-                <p><a href="#contact">Contact me about this project</a></p>
+                <p>This portfolio is a learning project created to practise semantic HTML, CSS styling and responsive
+                    web design.</p>
+                <a href="#contact">Contact me about this project <span aria-hidden="true">↗</span></a>
             </article>
-
             <article>
+                <p class="project-number">03/ LEARNING & STUDY PROJECT</p>
+                <h3>MCA Notes Hub</h3>
+                <p>Browse organized MCA study notes, important definitions, previous year question papers, and revision
+                    folders in Hinglish and English — hosted directly on Google Drive for free.</p>
+                <a href="#contact">Contact me about this project <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+                <p class="project-number">04 / UPCOMING</p>
                 <h3>JavaScript Practice Lab</h3>
-                <p>A planned collection of small JavaScript exercises to practise DOM manipulation, events, form validation and interactive user interfaces.</p>
-                <p><a href="#contact">Ask me about upcoming work</a></p>
+                <p>A planned collection of small JavaScript exercises to practise DOM manipulation, events, form
+                    validation and interactive user interfaces.</p>
+                <a href="#contact">Ask me about upcoming work <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+                <p class="project-number">05 / MORE WORK</p>
+                <h3>More Projects on GitHub</h3>
+                <p>I have built several other projects that are not showcased here. To see all of my work, follow me on
+                    GitHub for more projects and regular updates.</p>
+                <a href="https://github.com/ogsiddharth" target="_blank" rel="noopener noreferrer">Follow me on GitHub
+                    <span aria-hidden="true">↗</span></a>
             </article>
         </section>
 
-        <hr>
-
         <section id="contact">
             <h2>Contact Me</h2>
-            <p>Use this form to send a message. This HTML form is a front-end demonstration and does not send messages to a server yet.</p>
-
+            <p class="section-intro">Have a project idea or want to connect? Leave a message using the form below.</p>
             <form action="#" method="get">
                 <p>
-                    <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
                 </p>
                 <p>
-                    <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com"
+                        required>
                 </p>
                 <p>
-                    <label for="message">Message:</label><br>
-                    <textarea id="message" name="message" rows="5" cols="35" required></textarea>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message..."
+                        required></textarea>
                 </p>
-                <button type="submit">Submit Message</button>
+                <button type="submit">Send Message <span aria-hidden="true">→</span></button>
             </form>
+            <p class="form-note">This form is a front-end demonstration and does not send messages to a server yet.</p>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 Siddharth Maurya. Built as a Week 1 HTML learning project.</p>
-        <p><a href="https://github.com/ogsiddharth" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
+        <p>© 2026 Siddharth Maurya. Built with HTML and CSS.</p>
+        <p><a href="https://github.com/ogsiddharth" target="_blank" rel="noopener noreferrer">GitHub Profile <span
+                    aria-hidden="true">↗</span></a></p>
     </footer>
 </body>
+
 </html>
